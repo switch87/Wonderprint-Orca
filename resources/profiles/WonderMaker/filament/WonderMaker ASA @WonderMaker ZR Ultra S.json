@@ -5,6 +5,15 @@
 	"from": "system",
 	"setting_id": "GFSB01_07",
 	"instantiation": "true",
+	"nozzle_temperature": [
+		"260"
+	],
+	"nozzle_temperature_initial_layer": [
+		"260"
+	],
+	"fan_max_speed": [
+		"80"
+	],
 	"chamber_temperatures": [
 		"60"
 	],

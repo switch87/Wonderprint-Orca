@@ -5,6 +5,8 @@
 	"from": "system",
 	"setting_id": "GP015",
 	"instantiation": "true",
+	"internal_solid_infill_pattern": "monotonic",
+	"min_width_top_surface": "300%",
 	"description": "It has a general layer height, and results in general layer lines and printing quality. It is suitable for most general printing cases.",
 	"smooth_coefficient": "150",
 	"overhang_totally_speed": "50",
